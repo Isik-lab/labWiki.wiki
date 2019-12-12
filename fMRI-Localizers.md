@@ -1,1 +1,1 @@
-[OneDrive folder](https://livejohnshopkins-my.sharepoint.com/:f:/g/personal/avalenz1_jh_edu/Er22_S-yLipBhN3uC7PstJUByl0CiNhfDDpzIthQwNFCiw?e=hEW5PJ) to access and use the lab's fMRI localizers (faces/objects, social interaction, & theory of mind) 
+Use this [OneDrive folder](https://livejohnshopkins-my.sharepoint.com/:f:/g/personal/avalenz1_jh_edu/Er22_S-yLipBhN3uC7PstJUByl0CiNhfDDpzIthQwNFCiw?e=hEW5PJ) to access and run the lab's fMRI localizers (faces/objects, social interaction, & theory of mind) 
