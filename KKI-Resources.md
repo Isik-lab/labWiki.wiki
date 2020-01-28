@@ -1,4 +1,4 @@
-Please refer to [this document ](https://livejohnshopkins-my.sharepoint.com/:w:/g/personal/avalenz1_jh_edu/Ee9KnsbTq7tBuAHrNzwqngEBojK7YbZ0XWgyC052j8gEsg?e=g2maej)for information about getting started scanning at KKI. 
+Please refer to [this document](https://livejohnshopkins-my.sharepoint.com/:w:/g/personal/avalenz1_jh_edu/Ee9KnsbTq7tBuAHrNzwqngEBojK7YbZ0XWgyC052j8gEsg?e=g2maej) for information about getting started scanning at KKI. 
 
 Also, this is a useful overview of how to use the MRI computer, scanner, button box, etc. written by Li Guo from Jason Fischer’s lab: https://fischerlab.johnshopkins.edu/Li/HowToOperateMR1@KKI/ScannerOperationStepByStep.html 
 
