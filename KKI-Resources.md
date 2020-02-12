@@ -1,4 +1,4 @@
-Please refer to [this document](https://livejohnshopkins-my.sharepoint.com/:w:/g/personal/avalenz1_jh_edu/Ee9KnsbTq7tBuAHrNzwqngEBojK7YbZ0XWgyC052j8gEsg?e=g2maej) for information about getting started scanning at KKI. 
+Please refer to[this document](https://livejohnshopkins-my.sharepoint.com/:w:/g/personal/avalenz1_jh_edu/EdEiU0oqmOlNpRpZUSv_INcB2SDnPYqul0tv3hVo87MyGA?e=cWthMb) for information about getting started scanning at KKI. 
 Feel free to contribute if you have additional information ! 
 
 Look [here](https://livejohnshopkins-my.sharepoint.com/:x:/g/personal/avalenz1_jh_edu/EYNEZwns3mtIvHPLSWe83hEBGINLaNvnqgvYYQMTfNemAA?e=r04Xcc) for a template scan plan. 
