@@ -1,0 +1,3 @@
+Please refer to [this presentation](https://livejohnshopkins-my.sharepoint.com/:p:/g/personal/avalenz1_jh_edu/EcgyuF6jXm1Aku8YRrWWEvwBVZgfzhNqbMi4mXOr7oC-NQ?e=BXITA5) for information about running experiments (behavioral, EEG, & MRI) in the lab. 
+
+If you have specific questions or need clarification about anything, don't hesitate to ask Leyla ! If you would like to look over the IRB documents yourself, Alyssandra can show you how to access them.
