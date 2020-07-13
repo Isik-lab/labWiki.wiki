@@ -1,4 +1,8 @@
-Please refer to [this presentation](https://livejohnshopkins-my.sharepoint.com/:p:/g/personal/avalenz1_jh_edu/EcgyuF6jXm1Aku8YRrWWEvwBVZgfzhNqbMi4mXOr7oC-NQ?e=BXITA5) for information about running experiments (behavioral, EEG, & MRI) in the lab. 
+Please refer to [this presentation](https://drive.google.com/file/d/1K8spJD-25lSJXX3OBhGaoOmaZXBEEeCU/view?usp=sharing) for general information about running experiments (behavioral, EEG, & MRI) in the lab. 
+
+**IRB Training Information**
+
+Look [here](https://drive.google.com/file/d/1nvBG3vWZltRj0bKShJQC9Qom7jaZd7VB/view?usp=sharing) and [here](https://drive.google.com/file/d/1gMhgzWprnFhlDcgcq1NFj79H8FsNTc9q/view?usp=sharing) for instructions for creating IRB accounts & completing the IRB training for both Homewood & JHMI
 
 If you have specific questions or need clarification about anything, don't hesitate to ask Leyla ! If you'd like to access the IRB websites directly: look [here](https://ehirb.jhu.edu/) for the Homewood IRB and [here](https://e-irb.jhmi.edu/) for the JHMI IRB
 
