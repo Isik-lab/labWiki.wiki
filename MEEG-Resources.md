@@ -8,7 +8,7 @@
 
 ## EEG data acquisition
 
-[EEG data collection procedure - PBS](https://livejohnshopkins-my.sharepoint.com/:w:/g/personal/avalenz1_jh_edu/EZ_BONp_NQxKm8CB7lfXZ5MBmDVZA1K-P9sXT0YApce4oQ?e=J0GysT)
+[EEG data collection procedure](https://drive.google.com/file/d/1O8Ae6oVe6FnWjAIZsB1do5tdbYGIW9hM/view?usp=sharing)
 
 [EEG experiment checklist - PBS](https://livejohnshopkins-my.sharepoint.com/:b:/g/personal/ddima2_jh_edu/EbbHyq6Uc9xMlwZHLPAf7dIBxMnNJlfO1SDrrypVjosjgQ?e=bfv5qh)
 
