@@ -11,6 +11,7 @@
     - [mTurk][mturk]
 * [MEEG][meeg]
 * [fMRI][fmri]
+    * [KKI][kki]
     * [fMRIprep][fMRIprep]
         - [Singularity][singularity]
         - [BIDS][bids]
@@ -32,6 +33,8 @@
 
 [meeg]: https://github.com/Isik-lab/labWiki/wiki/MEEG-Resources.md
 
+[fmri]: https://github.com/Isik-lab/labWiki/wiki/fmri.md
+[kki]: https://github.com/Isik-lab/labWiki/wiki/KKI-Resources.md
 [fMRIprep]: https://github.com/Isik-lab/labWiki/wiki/fMRIprep.md
 [singularity]: https://github.com/Isik-lab/labWiki/wiki/singularity.md
 [bids]: https://github.com/Isik-lab/labWiki/wiki/BIDS.md
