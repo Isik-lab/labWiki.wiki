@@ -18,7 +18,7 @@
     * [localizers][localizers]
     * [freesurfer][freesurfer]
     
-[info]: https://github.com/Isik-lab/labWiki/wiki/essential_info.md    
+[info]: https://github.com/Isik-lab/labWiki/wiki/essential_info  
 [resources]: https://github.com/Isik-lab/labWiki/wiki/New-lab-members.md
 [coding]: https://github.com/Isik-lab/labWiki/wiki/Coding-resources-tutorials.md
 [dnns]: https://github.com/Isik-lab/labWiki/wiki/Intro-Deep-Neural-Network-materials.md
