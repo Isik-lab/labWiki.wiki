@@ -5,7 +5,7 @@
     - [Intro to DNNs](https://github.com/Isik-lab/labWiki/wiki/Intro-Deep-Neural-Network-materials)
     - [IRB protocols](https://github.com/Isik-lab/labWiki/wiki/Resources-for-Running-Experiments)
 * [ARCH](https://github.com/Isik-lab/labWiki/wiki/ARCH)
-    - [Rockfish](https://github.com/Isik-lab/labWiki/wiki/MARCC)
+    - [Rockfish](https://github.com/Isik-lab/labWiki/wiki/Rockfish)
     - [Globus](https://github.com/Isik-lab/labWiki/wiki/globus)
 * [Behavior experiments](https://github.com/Isik-lab/labWiki/wiki/behavior-exp-resources)
     - [mTurk](https://github.com/Isik-lab/labWiki/wiki/mTurk-resources)
