@@ -1,7 +1,7 @@
 # Lab Wiki
 * [Essential information][info]
-    - [Resources for new members][resources]
-    - [Coding resources][coding]
+    - [Resources for new members](https://github.com/Isik-lab/labWiki/wiki/New-lab-members.md)
+    - [Coding resources](https://github.com/Isik-lab/labWiki/wiki/Coding-resources-tutorials.md)
     - [Intro to DNNs][dnns]
     - [IRB protocols][irb]
 * [ARCH][arch]
@@ -10,9 +10,9 @@
 * [Behavior experiments][beh]
     - [mTurk][mturk]
 * [MEEG][meeg]
-* [fMRI][fmri]
-    * [KKI][kki]
-    * [fMRIprep][fMRIprep]
+* [fMRI](https://github.com/Isik-lab/labWiki/wiki/fmri.md)
+    * [KKI](https://github.com/Isik-lab/labWiki/wiki/KKI-Resources)
+    * [fMRIprep](https://github.com/Isik-lab/labWiki/wiki/fMRIprep.md)
         - [Singularity][singularity]
         - [BIDS][bids]
     * [localizers][localizers]
