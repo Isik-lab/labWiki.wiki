@@ -1,6 +1,6 @@
 # Lab Wiki
 * [Essential information][info]
-    - [Resources for new members](https://github.com/Isik-lab/labWiki/wiki/New-lab-members.md)
+    - [Resources for new members](https://github.com/Isik-lab/labWiki/wiki/New-lab-members)
     - [Coding resources](https://github.com/Isik-lab/labWiki/wiki/Coding-resources-tutorials.md)
     - [Intro to DNNs][dnns]
     - [IRB protocols][irb]
