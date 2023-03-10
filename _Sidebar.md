@@ -4,7 +4,7 @@
     - [Coding resources](https://github.com/Isik-lab/labWiki/wiki/Coding-resources-tutorials)
     - [Intro to DNNs](https://github.com/Isik-lab/labWiki/wiki/Intro-Deep-Neural-Network-materials)
     - [IRB protocols](https://github.com/Isik-lab/labWiki/wiki/Resources-for-Running-Experiments)
-    - [P Card] (https://github.com/Isik-lab/labWiki/wiki/Procurement-Card)
+    - [P Card](https://github.com/Isik-lab/labWiki/wiki/Procurement-Card)
 * [ARCH](https://github.com/Isik-lab/labWiki/wiki/ARCH)
     - [Rockfish](https://github.com/Isik-lab/labWiki/wiki/Rockfish)
     - [Globus](https://github.com/Isik-lab/labWiki/wiki/globus)
