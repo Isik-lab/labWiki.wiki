@@ -1,0 +1,4 @@
+1. Open HP Printer Monitor app on the lab laptop and check that it is connected to a printer. Tony says it should auto discover (if not, email him aplacilla@jhu.edu)
+2. Once you have the printer connected, you can open the file you want to print and set the printer settings.
+3. There are a variety of Document Sizes to choose from. If none of them are good for your purpose, create a custom size to make sure it’s the exact dimensions needed. It should then show you a preview with the dimensions displayed. At least one side of the poster has to be 42 inches or less (that’s the width of the roll).
+4. The Paper Source is “roll.” The Paper Type is “Super Heavyweight Plus Matte Paper.” It won’t print if you choose the wrong paper type. 
