@@ -6,7 +6,6 @@
     - [IRB protocols](https://github.com/Isik-lab/labWiki/wiki/Resources-for-Running-Experiments)
     - [P Card](https://github.com/Isik-lab/labWiki/wiki/Procurement-Card)
     - [Poster Printer]
-
 * [ARCH](https://github.com/Isik-lab/labWiki/wiki/ARCH)
     - [Rockfish](https://github.com/Isik-lab/labWiki/wiki/Rockfish)
     - [Globus](https://github.com/Isik-lab/labWiki/wiki/globus)
