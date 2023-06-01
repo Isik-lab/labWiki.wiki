@@ -5,7 +5,7 @@
     - [Intro to DNNs](https://github.com/Isik-lab/labWiki/wiki/Intro-Deep-Neural-Network-materials)
     - [IRB protocols](https://github.com/Isik-lab/labWiki/wiki/Resources-for-Running-Experiments)
     - [P Card](https://github.com/Isik-lab/labWiki/wiki/Procurement-Card)
-    - [Poster Printer](https://github.com/Isik-lab/labWiki/wiki/Poster-Printing-Instructions)
+    - [Poster Printing](https://github.com/Isik-lab/labWiki/wiki/Poster-Printing-Instructions)
 * [ARCH](https://github.com/Isik-lab/labWiki/wiki/ARCH)
     - [Rockfish](https://github.com/Isik-lab/labWiki/wiki/Rockfish)
     - [Globus](https://github.com/Isik-lab/labWiki/wiki/globus)
