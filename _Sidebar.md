@@ -11,6 +11,7 @@
     - [Globus](https://github.com/Isik-lab/labWiki/wiki/globus)
 * [Behavior experiments](https://github.com/Isik-lab/labWiki/wiki/behavior-exp-resources)
     - [mTurk](https://github.com/Isik-lab/labWiki/wiki/mTurk-resources)
+    - [Prolific](https://github.com/Isik-lab/labWiki/wiki/Prolific)
 * [MEEG](https://github.com/Isik-lab/labWiki/wiki/MEEG-Resources)
 * [fMRI](https://github.com/Isik-lab/labWiki/wiki/fmri)
     * [KKI](https://github.com/Isik-lab/labWiki/wiki/KKI-Resources)
