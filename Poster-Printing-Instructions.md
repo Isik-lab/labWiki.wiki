@@ -1,4 +1,5 @@
-1. Open HP Printer Monitor app on the lab laptop and check that it is connected to a printer. Tony says it should auto discover (if not, email him aplacilla@jhu.edu)
-2. Once you have the printer connected, you can open the file you want to print and set the printer settings.
-3. There are a variety of Document Sizes to choose from. If none of them are good for your purpose, create a custom size to make sure it’s the exact dimensions needed. It should then show you a preview with the dimensions displayed. At least one side of the poster has to be 42 inches or less (that’s the width of the roll).
-4. The Paper Source is “roll.” The Paper Type is “Super Heavyweight Plus Matte Paper.” It won’t print if you choose the wrong paper type. 
+1. When making a poster, use the page setup tool to first decide what dimensions you need. At least one side needs to be ≤ 42 inches
+2. After the poster has been made, you can rotate the page by 90 degree before printing if the width is > 42 inches. 
+3. Go to CogSci office and turn on the poster printer, it might take super long if it’s updating or having some errors. Always plan ahead.
+4. Next, save your poster and transfer it to the lab laptop. Open HP Printer Monitor app on the lab laptop and check that it is connected to a printer. Tony says it should auto discover (if not, email him aplacilla@jhu.edu)
+5. Control + P on opened PDF, in the Properties choose the right dimension and add one if there is no right dimension for you. In the preview, always check if it looks great before printing. The Paper Source is “roll.” The Paper Type is “Super Heavyweight Plus Matte Paper.” It won’t print if you choose the wrong paper type. 
