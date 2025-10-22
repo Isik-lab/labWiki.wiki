@@ -1,2 +1,2 @@
-* Procurement Card, or P Card, is a card paid by Leyla's personal funding (e.g. NIH grant) and Department allocated fundings. 
+* Procurement Card, or P Card, is a card paid by Leyla's lab funding (e.g. NIH grant) and Department allocated fundings. 
 * If you used P Card, please send the receipt to our Lab Manager or Leyla with a description of what it is (under construction: or upload it to the lab one drive folder)
