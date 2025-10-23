@@ -1,6 +1,6 @@
 # Getting Started with Meadows Research
 
-This document provides a practical overview for lab members on how to design, implement and launch behavioral experiments using Meadows Research.  It summarizes the official documentation and focuses on general principles (not just video or triplet‑choice tasks).
+This document provides a practical overview for lab members on how to design, implement and launch behavioral experiments using Meadows Research.  It summarizes the official documentation and focuses on general principles.
 
 ## What is Meadows Research?
 
@@ -55,7 +55,7 @@ When editing a task, go to the Stimuli tab.  You can choose a subset of the stim
 ## Previewing and Testing
 
 After adding tasks and stimuli:
-1. Use Preview Task on the right side of the design page to see how participants will experience the task.  For example, in a Drag‑rate task, you drag stimuli onto an arena and then click the Finish button to end the trial ￼.
+1. Use Preview Task on the right side of the design page to see how participants will experience the task.  For example, in a Drag‑rate task, you drag stimuli onto an arena and then click the Finish button to end the trial.
 2. Adjust parameters if necessary and preview again.
 3. Run small pilot tests with colleagues to ensure that stimuli load quickly (< 100 MB is recommended per session) and data are recorded correctly.
 
