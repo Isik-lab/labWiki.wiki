@@ -1,6 +1,6 @@
 # Getting Started with Meadows Research
 
-This document provides a practical overview for members of Kathy’s lab on how to design, implement and launch behavioral experiments using Meadows Research.  It summarizes the official documentation and focuses on general principles (not just video or triplet‑choice tasks).
+This document provides a practical overview for lab members on how to design, implement and launch behavioral experiments using Meadows Research.  It summarizes the official documentation and focuses on general principles (not just video or triplet‑choice tasks).
 
 ## What is Meadows Research?
 
