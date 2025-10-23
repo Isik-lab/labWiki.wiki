@@ -1,6 +1,6 @@
 # Getting Started with Meadows Research
 
-This document provides a practical overview for lab members on how to design, implement and launch behavioral experiments using Meadows Research.  It summarizes the official documentation and focuses on general principles.
+This document provides a practical overview for lab members on how to design, implement and launch behavioral experiments using Meadows Research.
 
 ## What is Meadows Research?
 
