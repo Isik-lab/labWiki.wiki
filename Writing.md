@@ -1,0 +1,1 @@
+Please refer to this [doc](https://docs.google.com/document/d/1hCtMGEpi9Oxc3Lw2DWD4xkaCtNOAGR5mmylSrCcy1HA/edit?usp=sharing) before writing conference or journal papers
