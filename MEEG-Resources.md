@@ -19,8 +19,8 @@ The EEG equipment is highly valuable as well as vulnerable. Cables and wires are
 Although running an EEG experiment may become an all-day routine for you, this is mostly not the case for your participants. Remember to explain what you are doing, and make sure the participant feels free to ask questions at all times. In addition, the participant should feel comfortable at any time. Be careful while preparing the (skin of the) participant for the EEG measurement. Scrubbing should not be painful.
 Also, work hygienically: do not use the same syringes, gel, needles, gauze sponges, etc., on more than one participant. Do not dip cotton swabs or syringes in the jar with gel after usage. Throw away gauze sponges, syringes, needles, etc. that fell on the floor (i.e., do not use them on the participant again).
 # Devices
-<img width="1200" height="1600" alt="unknown_2" src="https://github.com/user-attachments/assets/3b76d651-b5fd-4fed-baf3-4ab24649a2a5" />
-<img width="1200" height="1600" alt="unknown" src="https://github.com/user-attachments/assets/58b548b1-ce45-4e04-b907-9db0d297dbde" />
+<img width="400" height="500" alt="unknown" src="https://github.com/user-attachments/assets/58b548b1-ce45-4e04-b907-9db0d297dbde" />
+<img width="400" height="500" alt="unknown_2" src="https://github.com/user-attachments/assets/3b76d651-b5fd-4fed-baf3-4ab24649a2a5" />
 
 # Scheduling the EEG lab
 Before running the experiment, you should ask Leyla for authorized access to the scheduling Google Calendar, where you can see when the room is available and input your schedule.
